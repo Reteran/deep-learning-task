@@ -1,0 +1,14 @@
+Week 4 Task
+
+Topics: Deep Learning & CNNs — PyTorch basics, Tensors, Datasets/DataLoaders, CNN architectures, Loss functions.
+
+Required Output: Traffic Sign Classifier: PyTorch CNN trained on GTSRB dataset + embedded training/validation loss curves. Include whichever additional metrics or plots demonstrate your skills best (or both). Aim for very good results.
+
+Submission: Create your own GitHub repository for this task and push your code and embedded curves/plots there.
+
+Deadline: Next Thursday, 10/12/2026 (exact submission time will be shared).
+
+Free Books & Resources:
+• Deep Learning with PyTorch (Stevens, Antiga, Viehmann) — official PyTorch book/docs resources on tensors, datasets/dataloaders, autograd, and training loops
+• Dive into Deep Learning (d2l.ai) — free interactive textbook covering tensors, CNNs, loss functions, and PyTorch implementations
+• Neural Networks and Deep Learning (Michael Nielsen) — free online book on neural network fundamentals and backpropagation
